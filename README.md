@@ -26,8 +26,8 @@ Udemyの教材をベースに、バックエンドのDjangoへの移行や認証
 ### 1. リポジトリの取得
 
 ```bash
-git clone <フロントエンドのリポジトリURL>
-cd household-app-vite
+git clone https://github.com/ryu83475/household-app-frontend.git
+cd household-app-frontend
 ```
 
 ### 2. フロントエンドのセットアップ
@@ -50,6 +50,7 @@ npm run dev
 本アプリケーションを利用するには、Djangoのバックエンドを起動する必要があります。
 
 バックエンドのリポジトリに記載されているREADME.mdに従って、環境構築および開発サーバーの起動を行ってください。
+https://github.com/ryu83475/household-app-backend.git
 
 バックエンドの起動URL：
 
